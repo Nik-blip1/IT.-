@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT.Москва — Колледж цифровых профессий</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topline">
+  НАБОР НА 2026/27 УЧЕБНЫЙ ГОД •
+  <a href="#apply">Узнать о поступлении ↗</a>
+</div>
+
+<header class="header">
+  <a class="brand" href="#home">
+    <span class="brand-icon">IT.</span>
+    <span class="brand-name">МОСКВА</span>
+  </a>
+
+  <nav class="nav" id="nav">
+    <a href="#about">О колледже</a>
+    <a href="#programs">Направления</a>
+    <a href="#life">Студенческая жизнь</a>
+    <a href="#faq">Вопросы</a>
+  </nav>
+
+  <a class="header-cta" href="#apply">Поступить ↗</a>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="kicker">✳ КОЛЛЕДЖ ЦИФРОВЫХ ПРОФЕССИЙ</div>
+
+    <h1>Будущее<br>начинается <span>с тебя.</span></h1>
+
+    <p class="hero-lead">
+      Осваивай технологии, создавай проекты
+      и превращай интерес к IT в профессию.
+    </p>
+
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="#programs">
+        Выбрать направление ↗
+      </a>
+      <a class="btn btn-ghost" href="#about">
+        Познакомиться с колледжем
+      </a>
+    </div>
+
+    <div class="hero-meta">
+      <div><strong>IT.</strong><small>Мышление создателя</small></div>
+      <div><strong>∞</strong><small>Возможности роста</small></div>
+      <div><strong>01</strong><small>Твой первый шаг</small></div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="visual-glow"></div>
+    <div class="visual-image">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85" alt="Студенты за компьютерами">
+    </div>
+    <div class="floating-note">
+      <span>✳</span>
+      <div><b>Учись создавать</b><small>А не только пользоваться</small></div>
+    </div>
+    <div class="hero-sticker">THINK<br>FORWARD</div>
+  </div>
+</section>
+
+<div class="ticker">
+  ПРОГРАММИРОВАНИЕ ✳ ДИЗАЙН ✳
+  КИБЕРБЕЗОПАСНОСТЬ ✳ ЦИФРОВЫЕ ПРОЕКТЫ ✳
+</div>
+
+<section class="section about" id="about">
+  <div class="section-label">01 / О КОЛЛЕДЖЕ</div>
+
+  <div class="about-layout">
+    <h2>Не просто учёба.<br><span>Среда для идей.</span></h2>
+
+    <div class="about-copy">
+      <p>
+        IT.Москва — концепция современного колледжа,
+        где обучение связано с практикой, командной
+        работой и цифровыми технологиями.
+      </p>
+      <p>
+        Здесь можно пробовать разные роли,
+        собирать портфолио и находить направление,
+        которое действительно интересно.
+      </p>
+    </div>
+  </div>
+
+  <div class="feature-row">
+    <article class="feature-card">
+      <span>⌘</span>
+      <h3>Практика</h3>
+      <p>Создавай проекты и применяй полученные знания.</p>
+    </article>
+
+    <article class="feature-card">
+      <span>◫</span>
+      <h3>Команда</h3>
+      <p>Общайся, делись идеями и работай над задачами.</p>
+    </article>
+
+    <article class="feature-card">
+      <span>↗</span>
+      <h3>Развитие</h3>
+      <p>Пробуй новое и формируй собственное портфолио.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section programs" id="programs">
+  <div class="section-label">02 / НАПРАВЛЕНИЯ</div>
+  <h2>Выбери свой<br><span>цифровой путь.</span></h2>
+
+  <div class="program-grid">
+
+    <article class="program-card">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=85" alt="Программирование">
+      <div class="program-content">
+        <small>01 / CODE</small>
+        <h3>Разработка программного обеспечения</h3>
+        <p>Логика, код и создание цифровых продуктов.</p>
+10:32
+<a href="#apply">Подробнее ↗</a>
+      </div>
+    </article>
+
+    <article class="program-card">
+      <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=85" alt="Дизайн">
+      <div class="program-content">
+        <small>02 / DESIGN</small>
+        <h3>Дизайн цифровых продуктов</h3>
+        <p>Визуальные решения и удобные интерфейсы.</p>
+        <a href="#apply">Подробнее ↗</a>
+      </div>
+    </article>
+
+    <article class="program-card">
+      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=85" alt="Серверы">
+      <div class="program-content">
+        <small>03 / SYSTEMS</small>
+        <h3>Информационные системы</h3>
+        <p>Сети, серверы и защита данных.</p>
+        <a href="#apply">Подробнее ↗</a>
+      </div>
+    </article>
+
+  </div>
+  <p class="disclaimer">
+    Направления приведены как пример. Актуальные специальности
+    и условия обучения необходимо уточнить в колледже.
+  </p>
+</section>
+
+<section class="life" id="life">
+  <div class="life-image">
+    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1400&q=85" alt="Студенческая жизнь">
+  </div>
+
+  <div class="life-copy">
+    <div class="section-label">03 / СТУДЕНЧЕСКАЯ ЖИЗНЬ</div>
+    <h2>Твоя команда.<br><span>Твои проекты.</span></h2>
+    <p>
+      Колледж — это не только занятия.
+      Это новые знакомства, совместные идеи,
+      мероприятия и интересные проекты.
+    </p>
+
+    <div class="life-points">
+      <p>↗ Командные проекты</p>
+      <p>✳ Творческие активности</p>
+      <p>⌘ Профессиональная среда</p>
+    </div>
+  </div>
+</section>
+
+<section class="section apply" id="apply">
+  <div class="section-label">04 / ПОСТУПЛЕНИЕ</div>
+  <h2>Готов начать<br><span>свою историю?</span></h2>
+
+  <p>Заполни форму, чтобы познакомиться с направлениями обучения.</p>
+
+  <form id="applyForm">
+    <input name="name" type="text" placeholder="Твоё имя" required minlength="2">
+    <input name="email" type="email" placeholder="Электронная почта" required>
+
+    <select name="interest" required>
+      <option value="">Выбери направление</option>
+      <option>Программирование</option>
+      <option>Дизайн</option>
+      <option>Информационные системы</option>
+      <option>Пока не определился</option>
+    </select>
+
+    <button class="btn btn-primary" type="submit">
+      Отправить заявку ↗
+    </button>
+    <small id="formMessage">
+      Демонстрационная форма. Данные не отправляются на сервер.
+    </small>
+  </form>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="section-label">05 / FAQ</div>
+  <h2>Частые вопросы</h2>
+
+  <div class="faq-list">
+    <details>
+      <summary>Можно ли поступить после 9 класса?</summary>
+      <p>Это зависит от специальности и правил приёма колледжа.</p>
+    </details>
+
+    <details>
+      <summary>Нужен ли опыт программирования?</summary>
+      <p>Для многих начальных программ предварительный опыт не обязателен.</p>
+    </details>
+
+    <details>
+      <summary>Какие документы нужны?</summary>
+      <p>Список документов нужно уточнить в приёмной комиссии.</p>
+    </details>
+
+    <details>
+      <summary>Где узнать условия поступления?</summary>
+      <p>На официальном сайте учебного заведения или в приёмной комиссии.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <a class="brand" href="#home">
+    <span class="brand-icon">IT.</span>
+    <span class="brand-name">МОСКВА</span>
+  </a>
+
+  <p>Создавай. Исследуй. Развивайся.</p>
+
+  <small>© 2026 IT.Москва. Демонстрационный проект.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
